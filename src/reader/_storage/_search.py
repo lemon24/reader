@@ -428,7 +428,7 @@ class Search:
         def pq(
             limit: int | None, last: tuple[Any, ...] | None = None
         ) -> Iterable[EntrySearchResult]:
-            with wrap_exceptions(ENABLED_EXC | QUERY_EXC):  # type: ignore[operator]
+            with wrap_exceptions(ENABLED_EXC | QUERY_EXC):
                 yield from paginated_query(
                     self.get_db(),
                     make_query,
@@ -474,7 +474,7 @@ class Search:
             lambda: EntryNotFoundError(feed_url, entry_id),
         )
 
-    @wrap_exceptions(ENABLED_EXC | QUERY_EXC)  # type: ignore[operator]
+    @wrap_exceptions(ENABLED_EXC | QUERY_EXC)
     def search_entry_counts(
         self,
         query: str,
