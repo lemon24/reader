@@ -25,6 +25,8 @@ ignore =
     E704
     # TODO: pending https://github.com/PyCQA/flake8-bugbear/issues/525
     B042
+    # mutable module constant opinion
+    B916
 per-file-ignores =
     # __init__ modules export names
     src/reader/__init__.py: F401
